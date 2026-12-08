@@ -89,6 +89,7 @@ export default function Layout() {
       ]
     },
     { name: t('nav.baliky'), href: '/strelecke-balicky' },
+    { name: t('nav.darcekovyPoukaz'), href: '/darcekovy-poukaz' },
     { name: t('nav.cennik'), href: '/cennik' },
     { 
       name: t('nav.kurzy'), 
