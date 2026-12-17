@@ -1,9 +1,9 @@
 {
-  "title": "OZNAM",
-  "date": "27.10.2026",
-  "body": "V nedeľu 1.11. máme OTVORENÉ štandardne od 8:00 do 20:00hod., strieľa sa do 19:30 hod. Adresa: Kamenné nám. 1A (bývalý PRIOR, -2. poschodie). TEL: +421 911 650 032. Sledujte nás aj na Facebooku. ",
-  "body_en": "Address: Kamenné nám. 1A (former PRIOR, -2nd floor). CALL: +421 911 650 032. Follow us on Facebook.",
-  "body_de": "Adresse: Kamenné nám. 1A (ehemaliges PRIOR, -2. Stock). Rufen Sie +421 911 650 032 an. Folgen Sie uns auf Facebook.",
   "category": "OZNAM",
-  "active": true
+  "body": "Otváracie hodiny:\n- 24.12. od 9:00 do 15:00 hod.\n- 25. a 26.12.ZATVORENÉ\n- 27.12. od 9:00 do 18:00 hod.\n- 31.12. od 8:00 do 16:00 hod.\n- 1.1.2027 ZATVORENÉ\nOstatné dni bežné otváracie hodiny. Strieľa sa vždy do 30 min.pred záverečnou.",
+  "date": "17.12.2026",
+  "active": true,
+  "title": "OZNAM",
+  "body_en": "Address: Kamenné nám. 1A (former PRIOR, -2nd floor). CALL: +421 911 650 032. Follow us on Facebook.",
+  "body_de": "Adresse: Kamenné nám. 1A (ehemaliges PRIOR, -2. Stock). Rufen Sie +421 911 650 032 an. Folgen Sie uns auf Facebook."
 }
